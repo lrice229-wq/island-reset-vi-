@@ -1,0 +1,10 @@
+{
+  "name": "island-reset-vi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node tests/site.test.js",
+    "preview": "python3 -m http.server 4173 -b 127.0.0.1 -d dist"
+  }
+}
